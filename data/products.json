@@ -1065,6 +1065,11 @@
     "marketing_price": "4.40"
   },
   {
+    "product_name": "AYAM TALIWANG PASTA",
+    "product_code": "34400630",
+    "marketing_price": ""
+  },
+  {
     "product_name": "AYAM TERIYAKI SEASONING",
     "product_code": "31103113",
     "marketing_price": "3.0"
@@ -1972,7 +1977,7 @@
   {
     "product_name": "BALADO SEASONING",
     "product_code": "31407799",
-    "marketing_price": "0"
+    "marketing_price": "2.90"
   },
   {
     "product_name": "BALADO SEASONING",
@@ -3697,7 +3702,7 @@
   {
     "product_name": "BEEF MUSHROOM PREMIX / PB-SJ-531",
     "product_code": "31201531",
-    "marketing_price": "4.35"
+    "marketing_price": "5.25"
   },
   {
     "product_name": "BEEF MUSHROOM RAMYUN SEASONING",
@@ -4260,6 +4265,11 @@
     "marketing_price": "6.9"
   },
   {
+    "product_name": "BREADING HOT SPICY SEASONING",
+    "product_code": "31408224",
+    "marketing_price": ""
+  },
+  {
     "product_name": "BREADING POWDER",
     "product_code": "31406887",
     "marketing_price": "2.45"
@@ -4605,6 +4615,11 @@
     "marketing_price": ""
   },
   {
+    "product_name": "BUMBU AYAM BETUTU",
+    "product_code": "34400631",
+    "marketing_price": ""
+  },
+  {
     "product_name": "BUMBU AYAM GORENG KREMES",
     "product_code": "31102460",
     "marketing_price": "5.4"
@@ -4675,8 +4690,18 @@
     "marketing_price": ""
   },
   {
+    "product_name": "BUMBU BEBEK / AYAM GORENG PANDAN",
+    "product_code": "34400632",
+    "marketing_price": ""
+  },
+  {
     "product_name": "BUMBU BEBEK HITAM PASTA",
     "product_code": "34400612",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "BUMBU BEBEK HITAM PASTA",
+    "product_code": "34400633",
     "marketing_price": ""
   },
   {
@@ -7141,6 +7166,11 @@
   },
   {
     "product_name": "CHEESE SEASONING",
+    "product_code": "31503431",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "CHEESE SEASONING",
     "product_code": "D-110",
     "marketing_price": "11"
   },
@@ -7197,7 +7227,7 @@
   {
     "product_name": "CHEESE SEASONING",
     "product_code": "MT-515515",
-    "marketing_price": "4.1"
+    "marketing_price": "4.8"
   },
   {
     "product_name": "CHEESE SEASONING",
@@ -8507,7 +8537,7 @@
   {
     "product_name": "CHIILLI PEDAS POWDER",
     "product_code": "31406640",
-    "marketing_price": "4"
+    "marketing_price": "4.60"
   },
   {
     "product_name": "CHILI LEMON SEASONING",
@@ -8862,12 +8892,12 @@
   {
     "product_name": "CHILLI PEDAS GURIH POWDER",
     "product_code": "31406639",
-    "marketing_price": "3.2"
+    "marketing_price": "3.7"
   },
   {
     "product_name": "CHILLI PEDAS GURIH POWDER",
     "product_code": "31406641",
-    "marketing_price": "3.6"
+    "marketing_price": "4.15"
   },
   {
     "product_name": "CHILLI PEDAS GURIH POWDER",
@@ -12930,6 +12960,11 @@
     "marketing_price": ""
   },
   {
+    "product_name": "GULAI PASTA",
+    "product_code": "34400627",
+    "marketing_price": ""
+  },
+  {
     "product_name": "GULAI SAUS SEASONING",
     "product_code": "31406675",
     "marketing_price": ""
@@ -14132,6 +14167,11 @@
   {
     "product_name": "JAGUNG BAKAR KEJU SEASONING",
     "product_code": "31603109",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "JAGUNG BAKAR KEJU SEASONING",
+    "product_code": "31603110",
     "marketing_price": ""
   },
   {
@@ -16347,7 +16387,7 @@
   {
     "product_name": "KOREAN CAJUN SEASONING",
     "product_code": "31407009",
-    "marketing_price": "0"
+    "marketing_price": "15.0"
   },
   {
     "product_name": "KOREAN CHEESE SEASONING",
@@ -27057,7 +27097,7 @@
   {
     "product_name": "SMOKE SAUSAGE POWDER",
     "product_code": "31201539",
-    "marketing_price": "2.45"
+    "marketing_price": "2.70"
   },
   {
     "product_name": "SMOKE TRUFFLE SEASONING",
