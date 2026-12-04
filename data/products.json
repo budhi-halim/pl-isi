@@ -1125,6 +1125,11 @@
     "marketing_price": "47500"
   },
   {
+    "product_name": "BAKSO CUANKI SEASONING",
+    "product_code": "31201729",
+    "marketing_price": ""
+  },
+  {
     "product_name": "BAKSO PREMIX",
     "product_code": "31201184",
     "marketing_price": "4.8"
@@ -2047,7 +2052,7 @@
   {
     "product_name": "BALADO SEASONING",
     "product_code": "31408223",
-    "marketing_price": ""
+    "marketing_price": "2.45"
   },
   {
     "product_name": "BALADO SEASONING",
@@ -12962,7 +12967,7 @@
   {
     "product_name": "GULAI PASTA",
     "product_code": "34400627",
-    "marketing_price": ""
+    "marketing_price": "4.35"
   },
   {
     "product_name": "GULAI SAUS SEASONING",
@@ -13313,6 +13318,11 @@
     "product_name": "HONEY CHEESE SEASONING",
     "product_code": "31502924",
     "marketing_price": "0"
+  },
+  {
+    "product_name": "HONEY CORN SEASONING",
+    "product_code": "31503432",
+    "marketing_price": ""
   },
   {
     "product_name": "HONEY FLAVOUR",
@@ -13740,6 +13750,11 @@
     "marketing_price": "3.85"
   },
   {
+    "product_name": "HOT TOMATO SEASONING",
+    "product_code": "31802736",
+    "marketing_price": ""
+  },
+  {
     "product_name": "HVP MEATY POWDER",
     "product_code": "MT-34254",
     "marketing_price": "4.5"
@@ -13882,27 +13897,27 @@
   {
     "product_name": "HVP WCI / HV SM 06",
     "product_code": "HVP WCI",
-    "marketing_price": "2.4"
+    "marketing_price": "2.5"
   },
   {
     "product_name": "HVP WCI / HVP B",
     "product_code": "HVP WCI",
-    "marketing_price": "2.4"
+    "marketing_price": "2.5"
   },
   {
     "product_name": "HVP WCI / HVP CY 801",
     "product_code": "HVP WCI",
-    "marketing_price": "2.4"
+    "marketing_price": "2.5"
   },
   {
     "product_name": "HVP WCI / P3 IS",
     "product_code": "HVP WCI",
-    "marketing_price": "2.4"
+    "marketing_price": "2.5"
   },
   {
     "product_name": "HVP WCI / PB-HV-814",
     "product_code": "HVP WCI",
-    "marketing_price": "2.4"
+    "marketing_price": "2.5"
   },
   {
     "product_name": "Hot & Spicy Seasoning",
@@ -16447,6 +16462,11 @@
   {
     "product_name": "KOREAN SOY GARLIC POWDER",
     "product_code": "31700478",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "KOREAN SOY GARLIC SEASONING",
+    "product_code": "31700550",
     "marketing_price": ""
   },
   {
@@ -20931,6 +20951,11 @@
   },
   {
     "product_name": "ROASTED BEEF SEASONING",
+    "product_code": "31201730",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "ROASTED BEEF SEASONING",
     "product_code": "MT-1108392-0",
     "marketing_price": "5.7"
   },
@@ -22388,6 +22413,11 @@
     "product_name": "ROASTED CORN SEASONING",
     "product_code": "31603107",
     "marketing_price": "0"
+  },
+  {
+    "product_name": "ROASTED CORN SEASONING",
+    "product_code": "31603111",
+    "marketing_price": ""
   },
   {
     "product_name": "ROASTED CORN SEASONING",
@@ -25032,6 +25062,11 @@
   {
     "product_name": "SAOS PADANG SEASONING",
     "product_code": "31407300",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "SAOS PADANG SEASONING",
+    "product_code": "31408225",
     "marketing_price": ""
   },
   {
@@ -29227,7 +29262,7 @@
   {
     "product_name": "STRAWBERRY SEASONING",
     "product_code": "31900481",
-    "marketing_price": "3"
+    "marketing_price": "3.90"
   },
   {
     "product_name": "STRAWBERRY SEASONING",
@@ -29322,7 +29357,7 @@
   {
     "product_name": "STRAWBERRY SEASONING",
     "product_code": "31900702",
-    "marketing_price": ""
+    "marketing_price": "3.85"
   },
   {
     "product_name": "STRAWBERRY SEASONING",
