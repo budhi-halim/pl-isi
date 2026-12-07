@@ -9625,6 +9625,11 @@
     "marketing_price": "4.80"
   },
   {
+    "product_name": "CLASSIC BBQ SEASONING",
+    "product_code": "31408226",
+    "marketing_price": ""
+  },
+  {
     "product_name": "CLASSIC BBQ STEAK SEASONING",
     "product_code": "31406790",
     "marketing_price": ""
@@ -9977,7 +9982,7 @@
   {
     "product_name": "COKLAT CAPPUCINO SEASONING",
     "product_code": "31503399",
-    "marketing_price": ""
+    "marketing_price": "0"
   },
   {
     "product_name": "COKLAT KACANG SEASONING",
@@ -12207,7 +12212,7 @@
   {
     "product_name": "GARLIC POWDER",
     "product_code": "31802725",
-    "marketing_price": ""
+    "marketing_price": "0"
   },
   {
     "product_name": "GARLIC POWDER",
@@ -12222,7 +12227,7 @@
   {
     "product_name": "GARLIC POWDER",
     "product_code": "31802735",
-    "marketing_price": ""
+    "marketing_price": "0"
   },
   {
     "product_name": "GARLIC POWDER",
@@ -26522,6 +26527,16 @@
   {
     "product_name": "SEAWEED SEASONING",
     "product_code": "31301730",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "SEAWEED SEASONING",
+    "product_code": "31301744",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "SEAWEED SEASONING",
+    "product_code": "31301745",
     "marketing_price": ""
   },
   {
