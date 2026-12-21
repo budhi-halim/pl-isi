@@ -7201,6 +7201,11 @@
   },
   {
     "product_name": "CHEESE SEASONING",
+    "product_code": "31503434",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "CHEESE SEASONING",
     "product_code": "D-110",
     "marketing_price": "11"
   },
@@ -8612,7 +8617,7 @@
   {
     "product_name": "CHILLI BBQ SEASONING",
     "product_code": "31405865",
-    "marketing_price": ""
+    "marketing_price": "3.40"
   },
   {
     "product_name": "CHILLI BBQ SEASONING",
@@ -14222,6 +14227,16 @@
   {
     "product_name": "JAGUNG BAKAR KEJU SEASONING",
     "product_code": "31603110",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "JAGUNG BAKAR KEJU SEASONING",
+    "product_code": "31603114",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "JAGUNG BAKAR KEJU SEASONING",
+    "product_code": "31603115",
     "marketing_price": ""
   },
   {
