@@ -14085,6 +14085,26 @@
     "marketing_price": ""
   },
   {
+    "product_name": "INSTANT COFFEE EXTRACT POWDER",
+    "product_code": "62600019",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "INSTANT COFFEE EXTRACT POWDER",
+    "product_code": "62600020",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "INSTANT COFFEE EXTRACT POWDER",
+    "product_code": "62600021",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "INSTANT COFFEE EXTRACT POWDER",
+    "product_code": "62600022",
+    "marketing_price": ""
+  },
+  {
     "product_name": "INSTANT PUDDING POWDER",
     "product_code": "33200015",
     "marketing_price": "36.00"
@@ -24282,7 +24302,7 @@
   {
     "product_name": "SAMBAL BALADO SEASONING",
     "product_code": "31408085",
-    "marketing_price": ""
+    "marketing_price": "0"
   },
   {
     "product_name": "SAMBAL BALADO SEASONING",
@@ -31923,6 +31943,16 @@
     "product_name": "TRUFFLE POWDER",
     "product_code": "31802544",
     "marketing_price": "6.3"
+  },
+  {
+    "product_name": "TRUFFLE SEASONING",
+    "product_code": "31802738",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "TRUFFLE SEASONING",
+    "product_code": "31802740",
+    "marketing_price": ""
   },
   {
     "product_name": "TTEOKBOKKI OIL",
