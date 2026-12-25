@@ -191,6 +191,11 @@
   },
   {
     "product_name": "AMINO ACID POWDER",
+    "product_code": "31700551",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "AMINO ACID POWDER",
     "product_code": "MT-15000316",
     "marketing_price": "0"
   },
@@ -7202,6 +7207,11 @@
   {
     "product_name": "CHEESE SEASONING",
     "product_code": "31503434",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "CHEESE SEASONING",
+    "product_code": "31503435",
     "marketing_price": ""
   },
   {
@@ -28927,6 +28937,16 @@
   {
     "product_name": "SPICY SMOKE BEEF SEASONING",
     "product_code": "31408230",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "SPICY SMOKE BEEF SEASONING",
+    "product_code": "31408232",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "SPICY SMOKE BEEF SEASONING",
+    "product_code": "31408233",
     "marketing_price": ""
   },
   {
