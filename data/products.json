@@ -192,7 +192,7 @@
   {
     "product_name": "AMINO ACID POWDER",
     "product_code": "31700551",
-    "marketing_price": ""
+    "marketing_price": "5.0"
   },
   {
     "product_name": "AMINO ACID POWDER",
@@ -7211,7 +7211,7 @@
   },
   {
     "product_name": "CHEESE SEASONING",
-    "product_code": "31503435",
+    "product_code": "31503436",
     "marketing_price": ""
   },
   {
@@ -10755,6 +10755,11 @@
     "marketing_price": "0"
   },
   {
+    "product_name": "CREME BRULEE SEASONING",
+    "product_code": "31503435",
+    "marketing_price": ""
+  },
+  {
     "product_name": "CUKA PEDAS SEASONING",
     "product_code": "31405261",
     "marketing_price": "3.5"
@@ -14267,6 +14272,11 @@
   {
     "product_name": "JAGUNG BAKAR KEJU SEASONING",
     "product_code": "31603115",
+    "marketing_price": ""
+  },
+  {
+    "product_name": "JAGUNG BAKAR KEJU SEASONING",
+    "product_code": "31603116",
     "marketing_price": ""
   },
   {
@@ -26622,7 +26632,7 @@
   {
     "product_name": "SEAWEED SEASONING",
     "product_code": "31301746",
-    "marketing_price": ""
+    "marketing_price": "4.90"
   },
   {
     "product_name": "SEAWEED SEASONING",
